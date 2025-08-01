@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <select id="difficulty" onchange="changeDifficulty(this.value)">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+        <option value="impossible">Impossible</option>
+      </select>
+
+      <div class="score">
+        <div class="player">
+          <span class="symbol">X</span>
+          <span id="scoreX">0</span>
+        </div>
+        <div class="player">
+          <span class="symbol">O</span>
+          <span id="scoreO">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="status">Waiting...</div>
+
+    <div id="game"></div>
+
+    <button onclick="restartGame()" id="restart">Restart</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
